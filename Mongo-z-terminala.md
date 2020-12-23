@@ -1,7 +1,11 @@
 `sudo systemctl restart mongod`
+
 `sudo systemctl status mongod`
+
 `mongo --port 28015`
+
 `use alioko_db`
+
 `db.alioko_db.insert(<tu iban_insert>)` 
 https://github.com/AliOko/alioko.github.io/blob/master/testedbyalioko/mongodb/iban_insert.json
 
