@@ -1,11 +1,12 @@
 # Postman
 
-https://www.postmanlabs.com/postman-collection/index.html
-
 https://learning.postman.com/docs/writing-scripts/script-references/test-examples/
 
 https://learning.postman.com/docs/writing-scripts/script-references/postman-sandbox-api-reference/
 
+https://www.postmanlabs.com/postman-collection/index.html
+
+https://postman-quick-reference-guide.readthedocs.io/en/latest/cheatsheet.html
 
 https://www.chaijs.com/api/bdd/
 
