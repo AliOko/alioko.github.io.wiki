@@ -14,3 +14,7 @@ https://www.chaijs.com/api/bdd/
 https://testuj.pl/blog/testowanie-aplikacji-rest-przy-uzyciu-postmana/
 
 https://developers.google.com/sheets/api
+
+## Artykuły z wykorzystaniem Postmana
+
+https://ambertests.com/2019/01/28/postman-how-to-dynamic-iteration-within-a-collection/
